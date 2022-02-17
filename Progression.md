@@ -49,5 +49,6 @@ async function startDetecting() {
 }
 ```
 
-![Progression picture 1 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki1.png)
-![Progression picture 2 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki2.png)
+Landing page             |  Scanner page
+:-------------------------:|:-------------------------:
+![Progression picture 1 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki1.png)  |  ![Progression picture 2 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki2.png)
