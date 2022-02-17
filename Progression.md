@@ -50,4 +50,4 @@ async function startDetecting() {
 ```
 
 ![Progression picture 1 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki1.png)
-[https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki2.png](Progression picture 2 week 2)
+![Progression picture 2 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki2.png)
