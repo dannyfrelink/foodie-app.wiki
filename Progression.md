@@ -1,0 +1,50 @@
+## Week 1:
+
+The first week was mostly about getting to know your classmates. Therefore, there were a couple introduction exercises to start with. The week then continued with creating a business card for yourself using code. I struggled a long time with the design I wanted to use for my business card, but eventually I am happy with the result. I decided I wanted to add some animation to my business card as well, so I created a small badminton swing animation for it and a little graph animation on the back (the card can rotate). For the animation I used Greensock (Gsap). I also put together a simple team page with my teammates where you can click on the pictures to show our business cards (no live version).
+
+* [Link to my business card repo](https://github.com/dannyfrelink/business-card)
+* [Link to our team page repo](https://github.com/Rascalov/web-app-from-scratch-2122-DZT)
+
+## Week 2:
+
+In our second week, we got to start working on our final assignment. I had to choose a user story that interested me the most and I decided to work on the [Healthy food checker](https://github.com/cmda-minor-web/web-app-from-scratch-2122/blob/main/course/healthy-food-checker.md) user story. The reason I chose this user story, is because I think there is a lot of room to learn new things. I have to implement a barcode scanner, which is something I have no idea how to do. After some work during the two days this week, I got a nice start to the project. I created a barcode scanner which worked and started the styling of my pages. 
+
+### Barcode scanner
+```js
+async function startDetecting() {
+    const barcodeDetector = new BarcodeDetector();
+    let itemsFound = [];
+    const mediaStream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: 'environment' },
+    });
+
+    let barcodeValue;
+
+    const video = document.createElement('video');
+    video.srcObject = mediaStream;
+    video.autoplay = true;
+
+    videoDiv.append(video)
+
+    const render = () => {
+        barcodeDetector
+            .detect(video)
+            .then((barcodes) => {
+                barcodes.forEach((barcode) => {
+                    if (!itemsFound.includes(barcode.rawValue)) {
+                        itemsFound.push(barcode.rawValue);
+                        barcodeValue = barcode.rawValue;
+                        fetchWithBarcode(barcodeValue);
+                    }
+                });
+            })
+            .catch(console.error);
+    }
+
+    const renderLoop = () => {
+        requestAnimationFrame(renderLoop);
+        render();
+    }
+    renderLoop();
+}
+```
