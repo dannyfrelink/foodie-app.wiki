@@ -52,3 +52,9 @@ async function startDetecting() {
 Landing page             |  Scanner page
 :-------------------------:|:-------------------------:
 ![Progression picture 1 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki1.png)  |  ![Progression picture 2 week 2](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki2.png)
+
+## Week 3:
+
+This week started off with refactoring my previous written code. I already tried to separate most of my code in modules, but this time I wanted to do this for real. I searched for all access code that could be in a separate file. As a result, I ended up with a lot of files with each their own purpose. 
+
+After refactoring, I continued to work on my application. I added a loading state by creating an observer in JS. When the observer observes that my element comes into screen, the loading state will end. 
