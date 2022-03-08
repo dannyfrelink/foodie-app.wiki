@@ -70,5 +70,16 @@ Product page (top)             |  Product page (after scroll)
 ![Progression picture 3 week 3](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki5.png)  |  ![Progression picture 4 week 3](https://github.com/dannyfrelink/foodie-app/blob/main/images/progression-wiki6.png)
 
 Week 4:
+
+This week is all about the finishing touches on my project. I worked on some bugs that were still in my code. I also added hash routing to my website, so the user can search on the barcode they would like. Sadly, I didn't have enough time to clear all bugs from my project, since I didn't have time or couldn't find a solution.
+
+I also worked on the control flow of my project. I made one end of last week and got some feedback on that one. This week, I processed this feedback and created a new control flow of my website.
+
+### Last week:
+![Control flow v1](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow.jpg)
+
+### This week: 
+![Control flow v2](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow-v2.jpg)
+
 Control flow:
 ///////////////////////////    IMAGE    ///////////////////////////
