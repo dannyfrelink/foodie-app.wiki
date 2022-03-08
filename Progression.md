@@ -79,4 +79,4 @@ I also worked on the control flow of my project. I made one end of last week and
 ![Control flow v1](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow.jpg)
 
 ### This week: 
-![Control flow v2](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow-v2.jpg)
+![Control flow v2](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow2.jpg)
