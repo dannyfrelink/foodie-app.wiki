@@ -80,6 +80,3 @@ I also worked on the control flow of my project. I made one end of last week and
 
 ### This week: 
 ![Control flow v2](https://github.com/dannyfrelink/foodie-app/blob/main/images/control-flow-v2.jpg)
-
-Control flow:
-///////////////////////////    IMAGE    ///////////////////////////
